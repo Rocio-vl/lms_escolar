@@ -1,0 +1,29 @@
+version: 1.0
+project: diana-lms-escolar
+last_updated: 2026-05-01
+agents:
+  - name: constitution-architect
+    primary_skills:
+      - 001-lms-learning-paths
+      - 002-lms-evaluation-security
+      - 005-lms-role-permissions-governance
+    secondary_skills:
+      - 004-lms-course-content-management
+      - 003-lms-ai-socratic-tutor
+  - name: knowledge-engineer
+    primary_skills:
+      - 003-lms-ai-socratic-tutor
+      - 007-lms-gamification-certificates
+      - 006-lms-pwa-offline-experience
+    secondary_skills:
+      - 001-lms-learning-paths
+      - 004-lms-course-content-management
+  - name: plan-builder
+    primary_skills:
+      - 004-lms-course-content-management
+      - 005-lms-role-permissions-governance
+      - 002-lms-evaluation-security
+      - 006-lms-pwa-offline-experience
+    secondary_skills:
+      - 007-lms-gamification-certificates
+      - 003-lms-ai-socratic-tutor

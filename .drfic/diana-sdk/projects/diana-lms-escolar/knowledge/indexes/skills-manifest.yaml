@@ -1,0 +1,77 @@
+version: 1.0
+project: diana-lms-escolar
+last_updated: 2026-05-01
+skills:
+  - id: 001-lms-learning-paths
+    name: LMS Learning Path Management
+    criticality: high
+    source_of_truth:
+      - lms-constitution.md
+      - initiatives/001-lms-escolar/001-lms-spec.md
+    skill_doc: ../skills/001-lms-learning-paths.md
+    required_for:
+      - speckit.specify
+      - speckit.plan
+      - speckit.implement
+  - id: 002-lms-evaluation-security
+    name: LMS Evaluation Security
+    criticality: high
+    source_of_truth:
+      - lms-constitution.md
+      - initiatives/001-lms-escolar/001-lms-spec.md
+    skill_doc: ../skills/002-lms-evaluation-security.md
+    required_for:
+      - speckit.specify
+      - speckit.plan
+      - speckit.implement
+  - id: 003-lms-ai-socratic-tutor
+    name: LMS AI Socratic Tutor
+    criticality: medium
+    source_of_truth:
+      - lms-constitution.md
+      - initiatives/001-lms-escolar/001-lms-spec.md
+    skill_doc: ../skills/003-lms-ai-socratic-tutor.md
+    required_for:
+      - speckit.specify
+      - speckit.plan
+  - id: 004-lms-course-content-management
+    name: LMS Course Content Management
+    criticality: high
+    source_of_truth:
+      - lms-constitution.md
+      - initiatives/001-lms-escolar/001-lms-spec.md
+    skill_doc: ../skills/004-lms-course-content-management.md
+    required_for:
+      - speckit.specify
+      - speckit.plan
+      - speckit.implement
+  - id: 005-lms-role-permissions-governance
+    name: LMS Role Permissions and Governance
+    criticality: high
+    source_of_truth:
+      - lms-constitution.md
+      - initiatives/001-lms-escolar/001-lms-spec.md
+    skill_doc: ../skills/005-lms-role-permissions-governance.md
+    required_for:
+      - speckit.specify
+      - speckit.plan
+  - id: 006-lms-pwa-offline-experience
+    name: LMS PWA and Offline Experience
+    criticality: medium
+    source_of_truth:
+      - lms-constitution.md
+      - initiatives/001-lms-escolar/001-lms-spec.md
+    skill_doc: ../skills/006-lms-pwa-offline-experience.md
+    required_for:
+      - speckit.plan
+      - speckit.implement
+  - id: 007-lms-gamification-certificates
+    name: LMS Gamification and Certificates
+    criticality: medium
+    source_of_truth:
+      - lms-constitution.md
+      - initiatives/001-lms-escolar/001-lms-spec.md
+    skill_doc: ../skills/007-lms-gamification-certificates.md
+    required_for:
+      - speckit.plan
+      - speckit.implement

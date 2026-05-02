@@ -1,0 +1,20 @@
+version: 1.0
+project: diana-lms-escolar
+last_updated: 2026-05-01
+engines:
+  - name: OpenSpec
+    required_skills:
+      - 004-lms-course-content-management
+      - 002-lms-evaluation-security
+      - 005-lms-role-permissions-governance
+  - name: Generic-SDD
+    required_skills:
+      - 001-lms-learning-paths
+      - 006-lms-pwa-offline-experience
+      - 007-lms-gamification-certificates
+  - name: Speckit
+    required_skills:
+      - 001-lms-learning-paths
+      - 003-lms-ai-socratic-tutor
+      - 005-lms-role-permissions-governance
+      - 006-lms-pwa-offline-experience
